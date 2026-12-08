@@ -22,8 +22,4 @@ advent-of-code-2026/
 ├── inputs/                  # Personal puzzle inputs (gitignored!)
 │   ├── day01.txt
 │   └── day02.txt
-└── tests/                   # Unittest suites using official examples
-    ├── __init__.py
-        ├── test_day01.py
-            └── test_day02.py
 ```
